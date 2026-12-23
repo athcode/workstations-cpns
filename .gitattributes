@@ -1,0 +1,2 @@
+*.rs linguist-language=Rust linguist-detectable=true
+*.ps1 linguist-language=PowerShell linguist-detectable=true

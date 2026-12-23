@@ -1,0 +1,26 @@
+Workstations CPNS v1.0.0 | made with hearts by Athillah (SLeepyKOALA)
+======================================================================
+
+1. EKSTRAK SELURUH ISI ZIP TERLEBIH DAHULU
+   - Klik kanan file ZIP -> pilih "Extract All..." ke satu folder (misalnya: C:\Workstations-CPNS).
+   - JANGAN menjalankan "Workstations CPNS.exe" langsung dari dalam jendela preview ZIP.
+   - Pastikan folder "libs", "data", dan berkas "CREDITS.txt" tetap berada di folder yang sama.
+
+2. JIKA MUNCUL PERINGATAN WINDOWS SMARTSCREEN
+   - Saat pertama kali membuka "Workstations CPNS.exe", Windows mungkin menampilkan jendela biru
+     "Windows protected your PC".
+   - Klik "More info" lalu klik tombol "Run anyway" untuk menjalankan aplikasi.
+
+3. CARA MENAMBAH FOLDER MATERI ATAU FILE SATUAN (PDF / VIDEO / AUDIO)
+   - Buka aplikasi, lalu klik tombol "Sumber" di bilah navigasi atas (atau tombol di kartu Beranda).
+   - Bagian "Folder Materi": klik "+ Tambah Folder" untuk menautkan folder berisi video/PDF belajar Anda.
+   - Bagian "File Satuan PDF / Video / Audio": pilih pilar (Otomatis, TWK, TIU, TKP, atau UMUM)
+     lalu klik "+ Tambah File" untuk menambahkan file PDF, Video, atau Audio satuan.
+   - Tombol "Lepas" hanya menghapus daftar dari aplikasi dan TIDAK pernah menghapus file asli di komputer Anda.
+
+4. READ-ONLY & 100% OFFLINE
+   - Aplikasi bersifat read-only terhadap semua file materi asli Anda (tidak mengubah, memindah, atau menghapus file).
+   - Seluruh fitur berjalan sepenuhnya offline tanpa internet, termasuk:
+     * Bank Soal SKD CPNS 2026 (226 butir soal siap pakai)
+     * Simulasi CAT BKN 2026 (TWK / TIU / TKP + timer & evaluasi passing grade)
+     * Pembaca PDF native, pemutar video/audio, catatan timestamp, coret-coretan, dan OCR tulisan tangan lokal.

@@ -1,0 +1,9 @@
+Workstations CPNS v1.0.0
+made with hearts by Athillah (SLeepyKOALA)
+
+Aplikasi desktop lokal persiapan SKD CPNS 2026 (TWK, TIU, TKP, Bank Soal & Simulasi CAT).
+Paket distribusi resmi ini bersifat read-only terhadap berkas belajar pengguna.
+
+PEMBERITAHUAN INTEGRITAS:
+Berkas ini merupakan bagian dari verifikasi keaslian paket Workstations CPNS.
+Jangan mengubah, menyunting, atau menghapus berkas CREDITS.txt maupun metadata aplikasi.
